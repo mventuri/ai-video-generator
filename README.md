@@ -14,7 +14,7 @@ https://github.com/mventuri/ai-video-generator/raw/main/assets/final/kenji_morni
 
 Standard text-to-video generation suffers from **identity drift**, **wardrobe inconsistency**, and **audio collisions** (embedded music tracks restarting awkwardly at every cut). 
 
-To solve this, the production was decoupled into a deterministic **6-Phase Pipeline**:
+To solve this, the production was decoupled into a **6-Phase Pipeline**:
 
 1. **Character & Style Lock:** Establish an immutable visual anchor (`00_anchor_kenji.jpg`) defining facial traits, wardrobe, props, and 35mm film aesthetics before generating any scene.
 2. **Tabular Storyboard & Hybrid Transition Logic:** Map every shot with explicit transition rules (`Hard Cut` for spatial/temporal ellipses vs. `Continuous` for unbroken spatial motion).
