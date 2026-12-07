@@ -1,0 +1,58 @@
+{
+  "project": "Morning Commute",
+  "pipeline": "ai-cinema",
+  "aspect_ratio": "9:16",
+  "total_duration_seconds": 25,
+  "soundtrack": {
+    "title": "Before The Morning Rush",
+    "style": "Lo-Fi Hip Hop / Instrumental Rhodes & Boom-Bap",
+    "bpm": 85
+  },
+  "shots": [
+    {
+      "shot_id": "01",
+      "timecode": "0:00-0:05",
+      "transition": "Hard Cut",
+      "anchor_ref": "00_anchor_kenji.jpg",
+      "keyframe": "01_sidewalk_dawn.jpg",
+      "motion_prompt": "Steam rises steadily from the coffee cup; the man takes a slow breath, looking off-camera toward the street as pedestrians walk out of focus in the foreground and yellow cabs pass in the background. Slow camera push-in. Environmental sounds only of distant city hum and faint car horns, no background music.",
+      "audio_mix": "Ambient city hum at 0 dB; music fades in at -18 dB."
+    },
+    {
+      "shot_id": "02",
+      "timecode": "0:05-0:11",
+      "transition": "Hard Cut",
+      "anchor_ref": "00_anchor_kenji.jpg",
+      "keyframe": "02_skyscrapers.jpg",
+      "motion_prompt": "Camera tilts smoothly downward from the sunlit skyscraper peaks as the young man walks briskly along the sidewalk with his coffee cup, crowd and yellow cabs moving around him, environmental sounds only of rhythmic footsteps on concrete and rush-hour traffic hum, no background music.",
+      "audio_mix": "Footsteps and traffic ambience; music rises to -14 dB."
+    },
+    {
+      "shot_id": "03",
+      "timecode": "0:11-0:15",
+      "transition": "Hard Cut",
+      "anchor_ref": "00_anchor_kenji.jpg",
+      "keyframe": "03_subway_stairs.jpg",
+      "motion_prompt": "Over-the-shoulder shot from behind the young man walking down the concrete subway station steps into the warm glow of the station, commuters descending ahead, subtle handheld camera movement matching his walking pace, environmental sounds only of echoing footsteps and distant subway rumble, no background music.",
+      "audio_mix": "Echoing steps and subway rumble; music holds at -14 dB."
+    },
+    {
+      "shot_id": "04",
+      "timecode": "0:15-0:20",
+      "transition": "Hard Cut",
+      "anchor_ref": "00_anchor_kenji.jpg",
+      "keyframe": "04_train_profile.jpg",
+      "motion_prompt": "Side-profile close-up of the young man inside a moving subway train car wearing black over-ear headphones, warm golden sunlight flickering rhythmically across his face through the train window as the train speeds along, subtly nodding while looking out the window, slow camera pan right, environmental sounds only of muffled train track clatter and subway car rumble, no background music.",
+      "audio_mix": "Train clatter ducked/muffled; music peaks at -6 dB on beat drop."
+    },
+    {
+      "shot_id": "05",
+      "timecode": "0:20-0:25",
+      "transition": "Hard Cut",
+      "anchor_ref": "00_anchor_kenji.jpg",
+      "keyframe": "05_metro_exit.jpg",
+      "motion_prompt": "Medium shot of the young man exiting the metro station stairs onto the bustling New York-style city sidewalk in crisp morning daylight, adjusting his brown leather messenger bag strap with a determined expression, pedestrians walking past in the background, smooth backward tracking camera movement, environmental sounds only of footsteps on concrete, distant city traffic, and crisp morning air ambience, no background music.",
+      "audio_mix": "Street ambience returns; music fades out over last 1.5 seconds."
+    }
+  ]
+}
