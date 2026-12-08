@@ -16,7 +16,7 @@ Standard text-to-video generation suffers from **identity drift**, **wardrobe in
 
 To solve this, the production was decoupled into a **6-Phase Pipeline**:
 
-1. **Character & Style Lock:** Establish an immutable visual anchor (`00_anchor_kenji.jpg`) defining facial traits, wardrobe, props, and 35mm film aesthetics before generating any scene.
+1. **Character & Style Lock:** Establish an immutable visual anchor (`00_anchor_kenji.jpeg`) defining facial traits, wardrobe, props, and 35mm film aesthetics before generating any scene.
 2. **Tabular Storyboard & Hybrid Transition Logic:** Map every shot with explicit transition rules (`Hard Cut` for spatial/temporal ellipses vs. `Continuous` for unbroken spatial motion).
 3. **Iterative Keyframe Generation:** Generate starting keyframes shot-by-shot anchored to the master character reference.
 4. **Isolated Image-to-Video Animation:** Animate each keyframe with motion-only prompts and **strictly environmental foley** (explicitly suppressing background music during video generation).
